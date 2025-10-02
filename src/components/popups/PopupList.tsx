@@ -64,7 +64,7 @@ export default function PopupList(props: PopupListProps) {
           href={"/projects"}
           className="secondary-btn"
         >
-          View All (7)
+          View All (9)
         </Link>
       )}
     </div>

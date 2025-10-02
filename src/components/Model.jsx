@@ -57,7 +57,7 @@ export default function Model(props) {
             zIndex: 0
           }}
         >
-          3
+          4
         </button>
       </Html>}
       <mesh  geometry={nodes.Cube001.geometry} material={materials['white-board-material']} position={[-3.85, 9.001, 7.148]} scale={[1.635, 2.379, 0.065]} />
@@ -77,7 +77,7 @@ export default function Model(props) {
             zIndex: 0
           }}
         >
-          1
+          5
         </button>
       </Html>}
       <mesh geometry={nodes.Blinds.geometry} material={materials['blinds-material']} position={[1.969, 10.709, 6.972]} rotation={[0.005, -0.001, -0.002]} scale={[3.455, 0.494, 0.137]} />
@@ -117,7 +117,7 @@ export default function Model(props) {
             zIndex: 0
           }}
         >
-          5
+          1
         </button>
       </Html>}
       <group position={[6.491, 7.143, 5.575]} rotation={[0, 0.629, 0]} scale={[0.057, 0.031, 0.115]}>
@@ -149,7 +149,7 @@ export default function Model(props) {
             zIndex: 0
           }}
         >
-          2
+          3
         </button>
       </Html>}
       <group position={[2.179, 4.865, 5.151]} rotation={[2.977, 0, -Math.PI]} scale={[-1.035, -0.037, -0.382]}>
@@ -183,7 +183,7 @@ export default function Model(props) {
             zIndex: 0
           }}
         >
-          4
+          2
         </button>
       </Html>}
       </group>

@@ -2,7 +2,6 @@ import Image from "next/image";
 import TitleCycle from "./TitleCycle";
 import "@/styles/globals.scss";
 import Link from "next/link";
-import MobileCanvasModel from "./MobileCanvas";
 
 type tab = {
   title: string;
@@ -13,28 +12,29 @@ export const tabs: tab[] = [
   { title: "Career", path: "/career" },
   { title: "Qualifications", path: "/qualifications" },
   { title: "About", path: "/about" },
-  { title: "Contact", path: "/contact" },
+  { title: "Contact Me", path: "/contact" },
 ];
 
 export default function MobileHome() {
   return (
-    <>
-    <MobileCanvasModel/>
+    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
       <div className="landing-img-container">
         <Image
           className="landing-img-mobile"
           src="/visuals/kw-pic-square.svg"
-          width={120}
-          height={120}
+          width={150}
+          height={150}
           alt="profile"
         />
       </div>
-      <h1 style={{ marginTop: 32,marginBottom: 0 }}>Hello, I&apos;m Kirsten!</h1>
-      <p style={{ textAlign: "center", margin: 0 }}>
-        I&apos;m a freelance Mobile and Web Developer, specializing in:
+      <h1 style={{ marginTop: 0,marginBottom: 6 }}>Hi, I&apos;m Kirsten!</h1>
+      <p style={{ textAlign: "center",marginTop: 0, marginBottom: 48 }}>
+        I&apos;m a full-stack engineer and cybersecurity grad student, currently open to full-time roles and freelance opportunities in tech</p>
+      <p className='small-text' style={{ textAlign: "center", }}>
+        I specialize in:
       </p>
       <TitleCycle />
-      <div>
+      <div style={{marginTop: -24}}>
         <p className={"small-text"} style={{ margin: 0, textAlign: "center" }}>
           Check out my Work:
         </p>
@@ -43,7 +43,7 @@ export default function MobileHome() {
             return (
               <Link
                 href={t.path}
-                className={t.title === "Contact" ? "filled-btn" : "outline-btn"}
+                className={t.title === "Contact Me" ? "filled-btn" : "outline-btn"}
                 key={i}
               >
                 {t.title}
@@ -52,6 +52,6 @@ export default function MobileHome() {
           })}
         </div>
       </div>
-    </>
+    </div>
   );
 }

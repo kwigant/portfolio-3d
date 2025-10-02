@@ -5,8 +5,8 @@
       height: 60,
       alt: "ucsc",
       title: "San Jose State University",
-      description: "M.S Informatics, Cybersecurity",
-      date: "Expected Graduation: 2027",
+      description: "M.S Informatics, Cybersecurity Specialization",
+      date: "Expected Graduation: Fall 2026",
     },
 
     {
@@ -14,7 +14,7 @@
       width: 60,
       height: 60,
       alt: "ucsc",
-      title: "UC Santa Cruz",
+      title: "U.C Santa Cruz",
       description: "B.S Computer Science",
       date: "Graduated June 2020",
     },
@@ -29,6 +29,7 @@
     {title: 'PostgresQL', img: '/tech/postgresql.svg'},
     {title: 'Node.js', img: '/tech/nodejs.svg'},
     {title: 'TensorFlow.js', img: '/tech/tensorflow.svg'},
+    {title: 'Python', img: '/tech/vercel.svg'},
     {title: 'JavaScript', img: '/tech/javascript.svg'},
     {title: 'TypeScript', img: '/tech/typescript.svg'},
     {title: 'Three.js', img: '/tech/threejs.svg'},
@@ -36,6 +37,11 @@
     {title: 'Figma', img: '/tech/figma.svg'},
     {title: 'Blender', img: '/tech/blender.svg'},
     {title: 'Vercel', img: '/tech/vercel.svg'},
+    {title: 'Godot', img: '/tech/vercel.svg'},
+    {title: 'Express.js', img: '/tech/vercel.svg'},
+    {title: 'D3', img: '/tech/vercel.svg'},
+    {title: 'SEO Integration', img: '/tech/vercel.svg'},
+    {title: 'Firebase', img: '/tech/vercel.svg'},
 
   ];
 
@@ -73,7 +79,7 @@ export const career = [
     {
       src: "/visuals/freelancing.svg",
       alt: "freelance",
-      title: "Freelance Web & Mobile Developer",
+      title: "Freelance Web Developer",
       description: "Kirsten Wigant Dev Studio",
       date: "June 2025 - Present"
     },

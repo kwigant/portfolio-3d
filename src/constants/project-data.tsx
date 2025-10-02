@@ -39,13 +39,13 @@ export const allProjectData: projectData[] = [
           title: "The Challenge: Building the 3D Desk Model",
           src: "/projects/houseme/hm2.svg",
           description:
-            "The most complex part of this project was creating the interactive 3D desk model. It involved learning Blender from the ground up, designing a model polished enough to export, and then converting it into a functional JSX component with custom interactions. Finding the right export settings was its own adventure—but once I cracked that, everything clicked into place. Curious about the process? Feel free to reach out—I’d love to walk you through it!",
+            "The most complex part of this project was creating the interactive 3D desk model. It involved learning Blender from the ground up, designing a model polished enough to export, and then converting it into a functional JSX component with custom interactions. Curious about the process? Feel free to reach out—I’d love to walk you through it!",
         },
         {
           title: "Bringing It All Together",
           src: "/projects/houseme/hm3.svg",
           description:
-            "After completing the 3D model, I revisited my original design and reimagined it to match this more immersive direction. While the underlying site is technically simple, the creative and iterative process behind it turned it into something I’m genuinely proud of. It’s a reflection of both my development skills and design sensibilities, and I’m excited for you to explore and interact with it.",
+            "After completing the 3D model, I revisited my original design and reimagined it to match this more immersive direction. While the underlying site is technically straightforward, the creative and iterative process behind it turned it into something I’m genuinely proud of. It’s a reflection of both my development skills and design sensibilities, and I’m excited for you to explore and interact with it!",
         },
       ],
     },

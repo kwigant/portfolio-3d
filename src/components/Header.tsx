@@ -69,7 +69,7 @@ export default function Header(props: HeaderProps) {
 
       <Link href={"/about"} className="name-container">
         <h2>Kirsten Wigant</h2>
-        <h4>Fullstack Engineer</h4>
+        <h4>Full-Stack Engineer & Grad Student</h4>
       </Link>
 
       {props.home && (

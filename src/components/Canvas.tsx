@@ -2,19 +2,17 @@ import { Center } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
 import { Suspense } from "react";
 import Model from "./Model";
-import MobileModel from "./mobile/MobileModel";
 import "../styles/globals.scss";
-import useWindowDimensions from "@/hooks/useWindowDimensions";
+import BackgroundAnimator from "./BackgroundAnimator";
 
 export default function CanvasModel() {
-  const {width} = useWindowDimensions()
-   const isDesktop = width > 500 ? true : false
   return (
     <Canvas
       shadows={true}
       className="canvas"
-      style={{height:  isDesktop ? "70vh" : 280, marginBottom: isDesktop ? 0 : 32 }}
+      style={{height: "70vh", marginBottom: 0 }}
     >
+      <BackgroundAnimator />
       <hemisphereLight args={["#CB9FCD", "#3529A9", 4]} />
       <pointLight
         intensity={12}
@@ -43,7 +41,7 @@ export default function CanvasModel() {
       />
       <Suspense fallback={null}>
         <Center>
-          {isDesktop ? <Model/> : <MobileModel/>}
+          <Model/>
         </Center>
       </Suspense>
     </Canvas>
