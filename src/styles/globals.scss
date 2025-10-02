@@ -19,6 +19,14 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 35px;
+  margin-bottom: 24px;
+}
+
 .column {
   display: flex;
   flex-direction: column;
@@ -40,7 +48,7 @@ body {
 
 .canvas {
   background-color: #ffe8cc;
-  height: 75vh;
+  height: 70vh;
   border-radius: 0;
   margin-bottom: 0;
 }

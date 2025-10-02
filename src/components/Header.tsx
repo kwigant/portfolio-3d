@@ -31,7 +31,7 @@ export default function Header(props: HeaderProps) {
   return (
     <header
       style={{
-        justifyContent: props.back ? "center" : "space-evenly",
+        justifyContent: "center" ,
         alignItems: "center",
       }}
     >

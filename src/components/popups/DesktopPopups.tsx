@@ -68,6 +68,18 @@ export default function DesktopPopups(props: DesktopPopups) {
           onClose={() => props.closePopup()}
         />
       )}
+      {props.tab === "about" && (
+        <Popup
+          position={{
+            top: "16%",
+            left: "35%",
+            width: "400px",
+            height: "360px",
+          }}
+          name={"About"}
+          onClose={() => props.closePopup()}
+        />
+      )}
     </>
   );
 }

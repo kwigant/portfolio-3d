@@ -13,7 +13,7 @@ export default function CanvasModel() {
     <Canvas
       shadows={true}
       className="canvas"
-      style={{height:  isDesktop ? "75vh" : 280, marginBottom: isDesktop ? 0 : 32 }}
+      style={{height:  isDesktop ? "70vh" : 280, marginBottom: isDesktop ? 0 : 32 }}
     >
       <hemisphereLight args={["#CB9FCD", "#3529A9", 4]} />
       <pointLight

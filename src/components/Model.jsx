@@ -6,15 +6,17 @@ Command: npx gltfjsx@6.5.3 latest-portfolio.glb
 */
 
 import React, { useRef, useState } from 'react'
-import { useGLTF, OrthographicCamera, PerspectiveCamera } from '@react-three/drei'
+import { useGLTF, OrthographicCamera, PerspectiveCamera, Html } from '@react-three/drei'
 import { useFrame, useThree } from '@react-three/fiber'
+import { useRouter } from "next/navigation";
 
 export default function Model(props) {
   const { nodes, materials } = useGLTF('/latest-portfolio.glb')
-  
+  const router = useRouter();
+  const params = new URLSearchParams()
   
 
-    // const catHeadRef = useRef()
+  //   const catHeadRef = useRef()
   // const { mouse, camera } = useThree()
 
   // // Make the head follow the mouse
@@ -22,18 +24,62 @@ export default function Model(props) {
   //   if (!catHeadRef.current) return
 
   //   // Mouse is in [-1, 1] for both axes
-  //   const targetX = mouse.x * 0.5
-  //   const targetY = mouse.y * 0.5
+  //   const targetX = mouse.x * .9
+  //   const targetY = mouse.y * 2
 
   //   // Optional: smooth the rotation
   //   catHeadRef.current.rotation.y += (targetX - catHeadRef.current.rotation.y) * 0.1
   //   catHeadRef.current.rotation.x += (targetY - catHeadRef.current.rotation.x) * 0.1
   // })
+
+  function setTabByURL(tab) {
+    params.set("tab", tab);
+    router.push(`/?${params.toString()}`);
+  }
+
   return (
     <group {...props}  rotation={[0, Math.PI, 0]} dispose={null}>
       <OrthographicCamera makeDefault={true} zoom={75} far={1000} near={0.1} position={[-1.699, 10.565, -11.704]} rotation={[-2.944, -0.173, -3.107]} />
       <mesh   geometry={nodes.monitor.geometry} material={materials['monitor-material']} position={[-0.86, 6.013, 6.498]} scale={[1.56, 1.024, 0.16]} />
+       {<Html position={[-2.139, 7.1, 7.148]} zIndexRange={[1, 0]} center >
+        <button
+          onMouseOver={() => setTabByURL('projects')}
+          style={{
+            background: '#88cbb1ff',
+             color: '#292929ff',
+            borderRadius: '50%',
+            width: 40,
+            height: 40,
+            border: 'none',
+            cursor: 'pointer',
+            fontWeight: 'bold',
+            fontSize: 22,
+            zIndex: 0
+          }}
+        >
+          3
+        </button>
+      </Html>}
       <mesh  geometry={nodes.Cube001.geometry} material={materials['white-board-material']} position={[-3.85, 9.001, 7.148]} scale={[1.635, 2.379, 0.065]} />
+     {<Html position={[-4.639, 9.8, 7.148]} zIndexRange={[1, 0]} center >
+        <button
+          onMouseOver={() => setTabByURL('contact')}
+          style={{
+            background: '#88cbb1ff',
+            color: '#292929ff',
+            borderRadius: '50%',
+            width: 40,
+            height: 40,
+            border: 'none',
+            cursor: 'pointer',
+            fontWeight: 'bold',
+            fontSize: 22,
+            zIndex: 0
+          }}
+        >
+          1
+        </button>
+      </Html>}
       <mesh geometry={nodes.Blinds.geometry} material={materials['blinds-material']} position={[1.969, 10.709, 6.972]} rotation={[0.005, -0.001, -0.002]} scale={[3.455, 0.494, 0.137]} />
       <mesh geometry={nodes.Sphere006.geometry} material={materials['cat-body']} position={[4.402, 6.726, 7.701]} rotation={[0, 0, 0.387]} scale={[0.922, 0.686, 0.615]} />
       <mesh geometry={nodes.BézierCurve.geometry} material={materials['cat-tail']} position={[4.603, 6.243, 7.412]} rotation={[0, 0, 0.053]} scale={0.644} />
@@ -55,6 +101,25 @@ export default function Model(props) {
         <mesh geometry={nodes.Cube320_6.geometry} material={materials['plant-pot']} />
         <mesh geometry={nodes.Cube320_7.geometry} material={materials['plant-material']} />
       </group>
+        {<Html position={[6.239, 8.1, 7.148]} zIndexRange={[1, 0]} center >
+        <button
+          onMouseOver={() => setTabByURL('about')}
+          style={{
+            background: '#88cbb1ff',
+            color: '#292929ff',
+            borderRadius: '50%',
+            width: 40,
+            height: 40,
+            border: 'none',
+            cursor: 'pointer',
+            fontWeight: 'bold',
+            fontSize: 22,
+            zIndex: 0
+          }}
+        >
+          5
+        </button>
+      </Html>}
       <group position={[6.491, 7.143, 5.575]} rotation={[0, 0.629, 0]} scale={[0.057, 0.031, 0.115]}>
         <mesh geometry={nodes.Cube673.geometry} material={materials['record-cover-material']} />
         <mesh geometry={nodes.Cube673_1.geometry} material={materials['record-needle-material']} />
@@ -68,6 +133,25 @@ export default function Model(props) {
         <mesh geometry={nodes.Plane032.geometry} material={materials['college-banner-material']} />
         <mesh  geometry={nodes.Plane032_1.geometry} material={materials['diploma-material']} />
       </group>
+       {<Html position={[8.239, 4.9, 7.148]} zIndexRange={[1, 0]} center >
+        <button
+          onMouseOver={() => setTabByURL('career')}
+          style={{
+            background: '#88cbb1ff',
+            color: '#292929ff',
+            borderRadius: '50%',
+            width: 40,
+            height: 40,
+            border: 'none',
+            cursor: 'pointer',
+            fontWeight: 'bold',
+            fontSize: 22,
+            zIndex: 0
+          }}
+        >
+          2
+        </button>
+      </Html>}
       <group position={[2.179, 4.865, 5.151]} rotation={[2.977, 0, -Math.PI]} scale={[-1.035, -0.037, -0.382]}>
         <mesh geometry={nodes.Cube2257.geometry} material={materials['desktop-material']} />
         <mesh geometry={nodes.Cube2257_1.geometry} material={materials['desk-mat-material']} />
@@ -83,6 +167,25 @@ export default function Model(props) {
           <mesh geometry={nodes.Cube2257_10.geometry} material={materials['book-1-material']} />
           <mesh geometry={nodes.Cube2257_11.geometry} material={materials['book-2-material']} />
         </group>
+          {<Html position={[1.639, 5.1, 7.148]} zIndexRange={[1, 0]} center >
+        <button
+          onMouseOver={() => setTabByURL('qualifications')}
+          style={{
+            background: '#88cbb1ff',
+             color: '#292929ff',
+            borderRadius: '50%',
+            width: 40,
+            height: 40,
+            border: 'none',
+            cursor: 'pointer',
+            fontWeight: 'bold',
+            fontSize: 22,
+            zIndex: 0
+          }}
+        >
+          4
+        </button>
+      </Html>}
       </group>
       <mesh geometry={nodes['cat-head003'].geometry} material={materials['cat-head']} position={[3.254, 6.918, 7.473]} rotation={[0.052, -0.778, 0.502]} scale={[-0.127, -0.155, -0.137]} />
       <mesh geometry={nodes['cat-head008'].geometry} material={materials['cat-pupils']} position={[3.254, 6.918, 7.473]} rotation={[0.052, -0.778, 0.502]} scale={[-0.127, -0.155, -0.137]} />

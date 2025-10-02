@@ -10,6 +10,7 @@ import DesktopPopups from "@/components/popups/DesktopPopups";
 import useWindowDimensions from "@/hooks/useWindowDimensions";
 import MobileHome from "@/components/mobile/MobileHome";
 import { useHasMounted } from "@/hooks/useHasMounted";
+import Footer from "@/components/Footer";
 
 const Home: React.FC = () => {
   const [tab, setTab] = useState("");
@@ -48,6 +49,7 @@ const Home: React.FC = () => {
           <MobileHome />
         )}
       </div>
+       {isDesktop && <Footer/>}
     </div>
   );
 };

@@ -9,6 +9,11 @@ header {
   height: 60px;
   width: 100%;
   justify-content: space-evenly;
+
+  h4 {
+    text-align: center;
+    min-width: 176px;
+  }
 }
 
 .name-container {
@@ -16,7 +21,7 @@ header {
   flex-direction: column;
   text-align: center;
   align-items: center;
-  margin: 0;
+  margin: 0 24px;
   color: globals.$body-color;
   text-decoration: none;
 

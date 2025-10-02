@@ -9,6 +9,7 @@ import { career, education, projects, tech } from "@/constants/popup-data";
 import PopupList from "./PopupList";
 import PopupGrid from "./PopupGrid";
 import PopupContact from "./PopupContact";
+import PopupAbout from "./PopupAbout";
 
 type PopupProps = {
   name: string;
@@ -47,7 +48,7 @@ export default function Popup({ name, position, onClose }: PopupProps) {
         if (position.height === "280px") return "popup-250-h"; // education
         if (position.height === "320px") return "popup-400-r"; // tech
         if (position.height === "480px") return "popup-400-r"; // projects
-
+        if (position.height === "360px") return "popup-250-h"; // about
         return "popup-400-l"; // career
       case "850px":
         return "popup-850"; // contact
@@ -78,6 +79,9 @@ export default function Popup({ name, position, onClose }: PopupProps) {
           );
         case "Career":
           return <PopupList title={"Career"} list={career} clickable={false} />;
+        
+        case "About":
+          return <PopupAbout />;
       }
     }
   };
@@ -90,6 +94,7 @@ export default function Popup({ name, position, onClose }: PopupProps) {
         height: position.height,
         top: position.top,
         left: position.left,
+        zIndex: 200
       }}
       className={`popup ${getAnimationClass()}`}
     >

@@ -22,6 +22,24 @@ export function Model(props) {
       <mesh geometry={nodes.record.geometry} material={materials['Material.002']} position={[-0.517, 6.225, 5.481]} rotation={[-Math.PI, 0.629, 0]} scale={[-0.057, -0.031, -0.115]} />
       <mesh geometry={nodes.monitor.geometry} material={materials['monitor-material']} position={[4.038, 5.142, 6.742]} rotation={[0, 0.193, 0]} scale={[1.56, 1.024, 0.16]} />
       <mesh geometry={nodes['white-board'].geometry} material={materials['white-board-material']} position={[1.639, 7.102, 7.148]} scale={[2.452, 2.343, 0.065]} />
+      <Html position={[0, 6.25, 5.551]} distanceFactor={10} center>
+  <button
+    onClick={() => alert('Clicked on Whiteboard')}
+    style={{
+      background: '#007bff',
+      color: 'white',
+      borderRadius: '50%',
+      width: '25px',
+      height: '25px',
+      border: 'none',
+      cursor: 'pointer',
+      fontWeight: 'bold',
+      fontSize: '14px',
+    }}
+  >
+    1
+  </button>
+</Html>
       <group position={[2.179, 3.995, 5.151]} rotation={[2.977, 0, -Math.PI]} scale={[-1.035, -0.037, -0.382]}>
         <mesh geometry={nodes.Cube574.geometry} material={materials['desk-mat-material']} />
         <mesh geometry={nodes.Cube574_1.geometry} material={materials['keyboard-base-material']} />
