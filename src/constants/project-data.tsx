@@ -8,6 +8,7 @@ export const allProjectData: projectData[] = [
     title: "My Portfolio",
     tags: ["Live Website"],
     img: "/visuals/portfolio-3d.svg",
+    imgStartIdx: 0,
     description:
       "This website - from concept to code - was fully created by me. Crafted using Figma and Blender, developed with React and Next.js, and deployed on Vercel for all to see!",
     projectDetails: {
@@ -23,7 +24,6 @@ export const allProjectData: projectData[] = [
         "Three.js",
         "Next.JS",
         "TypeScript",
-       
         "Figma",
         "Blender",
          "Vercel",
@@ -31,21 +31,21 @@ export const allProjectData: projectData[] = [
       images: [
         {
           title: "Fun Fact: This is Actually My Second Portfolio",
-          src: "/projects/houseme/hm1.svg",
+          src: "/projects/portfolio/portfolio-old.gif",
           description:
-            "This version builds on my original portfolio—you can still view it here! While the first iteration had a solid foundation, it lacked clarity and interactivity. I wanted to push things further by integrating more visual storytelling, which led me to explore 3D design and bring a bit more artistic flair into the experience.",
+            "This version builds on my original portfolio - check it out below! While the first iteration had a solid foundation, it lacked clarity and interactivity. I wanted to push things further by integrating more visual storytelling, which led me to explore 3D design and bring a bit more artistic flair into the experience.",
         },
         {
           title: "The Challenge: Building the 3D Desk Model",
-          src: "/projects/houseme/hm2.svg",
+          src: "/projects/portfolio/portfolio-blender.png",
           description:
             "The most complex part of this project was creating the interactive 3D desk model. It involved learning Blender from the ground up, designing a model polished enough to export, and then converting it into a functional JSX component with custom interactions. Curious about the process? Feel free to reach out—I’d love to walk you through it!",
         },
         {
           title: "Bringing It All Together",
-          src: "/projects/houseme/hm3.svg",
+          src: "/projects/portfolio/portfolio-final.png",
           description:
-            "After completing the 3D model, I revisited my original design and reimagined it to match this more immersive direction. While the underlying site is technically straightforward, the creative and iterative process behind it turned it into something I’m genuinely proud of. It’s a reflection of both my development skills and design sensibilities, and I’m excited for you to explore and interact with it!",
+            "After completing the 3D model, I revisited my original design and reimagined it to match this more immersive direction. While the underlying site is technically straightforward, the creative and iterative process behind it turned it into something I’m extremely proud to show you. It’s a reflection of both my development skills and design sensibilities, and I’m excited for you to explore and interact with it! For the best experience, view on desktop",
         },
       ],
     },
@@ -80,6 +80,7 @@ export const allProjectData: projectData[] = [
     id: "zen-tank",
     title: "Zen Tank",
     img: "/visuals/zen-tank.svg",
+    imgStartIdx: 0,
     tags: ["Demo Ready"],
     description:
       "A React Native App designed to help plan and visualize a healthy aquarium ecosystem for your fish tank!",
@@ -113,7 +114,7 @@ export const allProjectData: projectData[] = [
         },
         {
           title: "Laying the Foundation for AR",
-          src: "/projects/houseme/hm3.svg",
+          src: "/projects/zen-tank/zen-tank-demo.gif",
           description:
             "With the API connected to the front end, my next step was optimizing performance and refining the user experience. At this stage, Zen Tank has a solid foundation, and I'm excited to move into the next phase: integrating AR. That means modeling a lot of fish—so wish me luck as I dive into the 3D side of things!",
         },
@@ -150,6 +151,7 @@ export const allProjectData: projectData[] = [
     id: "tarot-ai",
     title: "Tarot AI",
     tags: ["AI in Training"],
+    imgStartIdx: 0,
     img: "/visuals/tarot-ai.svg",
     description:
       "A proof-of-concept React Native app that uses AI to identify any tarot card and provide its most likely associated meaning. ",
@@ -170,21 +172,21 @@ export const allProjectData: projectData[] = [
       images: [
         {
           title: "Experimenting with AI Training",
-          src: "/projects/houseme/hm1.svg",
+          src: "/projects/tarot-ai/tai-1.gif",
           description:
-            "I created this project to gain hands-on experience with training an AI model—and was pleasantly surprised by how straightforward it was to get started. I began with five tarot cards, collecting around 100 images of each, and used Teachable Machine to train the model. It worked… just not very consistently. 😅",
+            "I started this project to get hands-on experience training an AI model and was surprised by how easy it was to begin. Using Teachable Machine, I trained a model on five tarot cards with about 100 images each. It worked... just not reliably. The detailed, stylized art of tarot cards made it clear that the model needed thousands of images for accuracy, not hundreds. Since gathering that many would take time, I shifted my focus to app development, with plans to revisit the model later.",
         },
         {
           title: "Lessons in Image Recognition",
-          src: "/projects/houseme/hm2.svg",
+          src: "/projects/tarot-ai/tai-2.gif",
           description:
-            "Because tarot cards often feature highly stylized, detailed illustrations—especially of people—the model requires a much larger dataset to reliably distinguish between cards. It turns out that a few hundred images isn’t quite enough; to achieve high accuracy, I’d need thousands. So for now, expanding the model is on hold (finding that many quality images is no small task!), but the core concept is solid and promising.",
+            "The next step was building a server to host the trained AI model and handle API requests. Using Node.js and Express, I created a simple server with a single endpoint that receives an image, processes it, and passes it to the model. The model then analyzes the image and returns a list of all tarot cards it recognizes, along with confidence scores. The card at the top of the list with the highest score is the model’s top prediction.", 
         },
         {
           title: "Building the Backend + App Integration",
-          src: "/projects/houseme/hm3.svg",
+          src: "/projects/tarot-ai/tai-3.gif",
           description:
-            "Once the model was trained, I exported it and set up a standalone Node.js server that receives an image from the React Native app, runs it through the model, and returns the most likely result. While there's still more to do—like styling the app and adding support for additional cards—I’m happy to have the core functionality working end-to-end. It’s a great foundation for future improvements.",
+            "Once the server was up and running I was able to create a simple react native app that allows you to take pictures of real tarot cards and get the most likely result. While there's still more to do — like adding descriptions of each card, styling the app, and much more AI model training — I’m happy to have the core functionality working end-to-end. It’s a great foundation for future improvements!",
         },
       ],
     },
@@ -201,6 +203,7 @@ export const allProjectData: projectData[] = [
 
   {
     id: "cx-px-cloud",
+    imgStartIdx: 0,
     title: "Cisco | CX & PX Cloud",
     tags: ["Cisco Owned"],
     img: "/visuals/cisco-logo.svg",
@@ -231,6 +234,7 @@ export const allProjectData: projectData[] = [
   },
   {
     id: "xdstudio",
+    imgStartIdx: 0,
     title: "Cisco | XDStudio & CMS",
     tags: ["Cisco Owned"],
     img: "/visuals/cisco-logo.svg",
@@ -255,6 +259,7 @@ export const allProjectData: projectData[] = [
   },
   {
     id: "cx-platform",
+    imgStartIdx: 0,
     title: "Cisco | CX Platform",
     tags: ["Cisco Owned"],
     img: "/visuals/cisco-logo.svg",
@@ -282,6 +287,7 @@ export const allProjectData: projectData[] = [
   },
   {
     id: "houseme",
+    imgStartIdx: 0,
     title: "HouseMe Network LLC",
     tags: ["My Startup"],
     img: "/visuals/houseme-logo.svg",
@@ -299,24 +305,24 @@ export const allProjectData: projectData[] = [
       techStack: ["React", "NextJS", "GraphQL", "Axios", "mySQL"],
       images: [
         {
-          title: "",
+          title: "Creating a One-Stop Rental Solution: The Early Days",
           src: "/projects/houseme/hm1.svg",
           description:
-            "An ambitious personal project turned start-up - a social network dedicated to helping you with all your rental needs! From search, to sign, and beyond we are a platform dedicated to helping both renters and landlords throughout every step of the process.",
+            "What started as a fun idea between friends turned into a business that my team and I dedicated years trying to build up. The goal was to create a one-stop shop for both landlords and tenants alike to streamline the rental housing process. We started by going through constant rounds of design and usability studies in order to determine the bast path forward.",
         },
         {
-          title: "",
+          title: "Learning by Building",
           src: "/projects/houseme/hm2.svg",
           description:
-            "An ambitious personal project turned start-up - a social network dedicated to helping you with all your rental needs! From search, to sign, and beyond we are a platform dedicated to helping both renters and landlords throughout every step of the process.",
+            "Seeing as my team and I were still in college and not seasoned developers, it took a lot of time and revisions to get a workable demo. Though As our development skills grew, so did the product. What was originally figma designs slowly turned into a functional website with features like household groups, in-site messaging, listing management, and more!", 
         },
         {
-          title: "",
-          src: "/projects/houseme/hm3.svg",
+          title: "From Prototype to Perspective",
+          src: "/projects/houseme/hm3.gif",
           description:
-            "An ambitious personal project turned start-up - a social network dedicated to helping you with all your rental needs! From search, to sign, and beyond we are a platform dedicated to helping both renters and landlords throughout every step of the process.",
-        },
-      ],
+            "Over 4+ years, we developed multiple functional prototypes—Android, React Native, and web—and secured $20k in investments. In hindsight, we could have been a lot more efficient. We started with an app idea but ended up with a website. Expertise was limited, and we had to become our own experts. Even though we didn’t end up launching, I’m still really proud of what we accomplished! It gave me the confidence to take on any project and a deeper understanding and respect of startup culture.",
+        }
+      ]
     },
 
     more: {

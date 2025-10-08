@@ -114,7 +114,7 @@ export default function Profile() {
               <div className="divider" />
             </div>
 
-            <ImageGallery images={profile[0].projectDetails.images} />
+            <ImageGallery images={profile[0].projectDetails.images} startingIdx={profile[0].imgStartIdx}/>
           </main>
         </div>
       </div>

@@ -106,7 +106,7 @@ export const devData: projectList[] = [
                 img: '/visuals/houseme-logo.svg',
                 description: 'This site is currently being worked on and not yet active, check back in later to see the details!',
                 tags: [
-                    "UX Research & Design", "SEO Implementation", "Google Search Console", "Squarespace"
+                    "UX Research & Design", "SEO Implementation", "Squarespace"
                 ]
             }, 
             {   

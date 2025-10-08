@@ -6,6 +6,7 @@ import "../styles/Header.scss";
 import Image from "next/image";
 import Link from "next/link";
 import MobileHeader from "@/components/mobile/MobileHeader";
+import { project } from "@/constants/types";
 export default function Projects() {
   return (
     <div className="page-container">
@@ -33,8 +34,26 @@ export default function Projects() {
             <div className="divider" />
           </div>
           {d.list.map((d, i) => (
+            <>
+            {d.path !== "" && 
             <Link href={d.path} className="project-list-item" key={i}>
-              <Image
+              {projectListItemInterior(d)}
+            </Link>}
+            {d.path === "" && 
+            <div className="project-list-item" key={i}>
+              {projectListItemInterior(d)}
+            </div>}
+            </>
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function projectListItemInterior(d: project) {
+  return (
+   <> <Image
                 className="project-list-img"
                 src={d.img}
                 width={200}
@@ -42,7 +61,7 @@ export default function Projects() {
                 alt={d.title}
               />
 
-              <div className="column hover-underline-animation column-spacing">
+              <div className={d.path === '' ? "column column-spacing" : "column hover-underline-animation column-spacing"}>
                 <h3>{d.title}</h3>
 
                 <div className={"projects-row"}>
@@ -53,11 +72,6 @@ export default function Projects() {
                   ))}
                 </div>
                 <p>{d.subtitle}</p>
-              </div>
-            </Link>
-          ))}
-        </div>
-      ))}
-    </div>
-  );
+              </div></>
+  )
 }

@@ -1,14 +1,24 @@
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "@/styles/globals.scss";
 import Link from "next/link";
 import { Gallery } from "@/constants/types";
+import { usePathname } from "next/navigation";
 
 type PropsGallery = {
   images: Gallery[];
+  startingIdx: number;
 };
+
 export default function ImageGallery(props: PropsGallery) {
-  const [currentIdx, setCurrentIdx] = useState(0);
+  const [currentIdx, setCurrentIdx] = useState(props.startingIdx);
+  const pathname = usePathname();
+
+  useEffect(() => {
+    // Update state when the pathname changes
+    setCurrentIdx(0);
+  }, [pathname]);
+
   function rightClick() {
     if (currentIdx < props.images.length - 1) setCurrentIdx(currentIdx + 1);
     else setCurrentIdx(0);
@@ -58,10 +68,10 @@ export default function ImageGallery(props: PropsGallery) {
           />
         </button>
       </div>
-      <p style={{ marginTop: 12 }}>{props.images[currentIdx].description}</p>
+      <p style={{ marginTop: 12, marginBottom: 48 }}>{props.images[currentIdx].description}</p>
 
       <div className="image-gallery">
-        <Image fill={true} src={getImage()} alt={"project image"} />
+        <Image fill={true} src={getImage()} alt={"project image"} style={{  objectFit: (getImage()).includes('.gif') ? 'contain' : 'cover'}}/>
       </div>
     </div>
   );
