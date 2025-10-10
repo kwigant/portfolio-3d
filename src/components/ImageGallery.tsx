@@ -70,9 +70,9 @@ export default function ImageGallery(props: PropsGallery) {
       </div>
       <p style={{ marginTop: 12, marginBottom: 48 }}>{props.images[currentIdx].description}</p>
 
-      <div className="image-gallery">
-        <Image fill={true} src={getImage()} alt={"project image"} className={(getImage()).includes('.gif') ? "image-gallery-gif" : "image-gallery" }/>
-      </div>
+      
+        <Image width={200} height={200} src={getImage()} alt={"project image"} className={(getImage()).includes('.gif') ? "image-gallery-gif" : "image-gallery" }/>
+      
     </div>
   );
 }

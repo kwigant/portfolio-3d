@@ -13,8 +13,8 @@ export default function Contact() {
                <Image
                  className="landing-img-mobile"
                  src="/visuals/kw-img.jpg"
-                 width={150}
-                 height={150}
+                 width={140}
+                 height={140}
                  alt="profile"
                />
              </div>
@@ -26,7 +26,7 @@ export default function Contact() {
             graduate student, currently focused on part-time and freelance
             opportunities, while remaining open to the right full-time role in tech.
           </p>
-          <p style={{ fontSize: 13, marginBottom: 0, }}>
+          <p style={{ fontSize: 14, marginBottom: 0, }}>
             If you&apos;re looking for a website, an application, or simply have
             questions about my work, feel free to reach out — I’d be happy to
             connect and explore how we can collaborate!
@@ -39,7 +39,7 @@ export default function Contact() {
                      height={24}
                      alt={"linkedin"}
                    />
-                   <p style={{ marginLeft: 8, marginRight: 24 }}>linkedin.com/in/kirsten-wigant</p>
+                   <p style={{ marginLeft: 8, marginRight: 24, fontSize: 14, }}>linkedin.com/in/kirsten-wigant</p>
                  </div>
                  <div className="row">
                    <Image
@@ -49,7 +49,7 @@ export default function Contact() {
                      alt={"email"}
                    />
                    <p onClick={() => {navigator.clipboard.writeText('kirsten.wigant@gmail.com')}}
- style={{ marginLeft: 8 }}>kirsten.wigant@gmail.com</p>
+ style={{ marginLeft: 8, fontSize: 14, }}>kirsten.wigant@gmail.com</p>
                  </div>
                </div>
              </div>

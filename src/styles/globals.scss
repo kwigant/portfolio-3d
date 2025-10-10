@@ -310,10 +310,14 @@ p {
     height: 200px;
     width: 100%;
     object-fit: contain;
+    box-shadow: none;
+    margin-top: -200px;
   }
 
   .image-gallery-gif {
     height: 300px;
+    margin-top: -200px;
+    box-shadow: none;
   }
 
   .desktop-view {
@@ -347,6 +351,16 @@ p {
     grid-template-columns: 1fr;
     margin-top: 24;
     margin-bottom: 48;
+  }
+
+  footer {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    font-size: 14px !important;
+    flex-direction: column;
+    align-items: center;
+    height: 100px;
+    text-align: center;
   }
 }
 
