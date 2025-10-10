@@ -103,7 +103,7 @@ export const devData: projectList[] = [
                 path: '',
                 title: 'Client Squarespace Site',
                 subtitle: 'Designing and Implementing a squarespace site for a new healthcare practice in my local area',
-                img: '/visuals/houseme-logo.svg',
+                img: '/visuals/in-progress.svg',
                 description: 'This site is currently being worked on and not yet active, check back in later to see the details!',
                 tags: [
                     "UX Research & Design", "SEO Implementation", "Squarespace"
@@ -114,7 +114,7 @@ export const devData: projectList[] = [
                 path: '',
                 title: 'Client Portfolio',
                 subtitle: 'A public portfolio for a client in the Video Production & Animation Space',
-                img: '/visuals/houseme-logo.svg',
+                img: '/visuals/in-progress.svg',
                 description: 'This site is currently being worked on and not yet active, check back in later to see the details!',
                 tags: [
                     "React", "NextJS","TypeScript", "UX Research & Design", "Figma"

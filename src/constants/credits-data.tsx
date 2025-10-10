@@ -67,4 +67,34 @@ export const credits = [
       title: "Certified Icon",
       link: '<a href="https://www.flaticon.com/free-icons/right-chevron" title="right chevron icons">Right chevron icons created by th studio - Flaticon</a>',
     },
+    {
+      title: "In Progress Icon", 
+      link: '<a href="https://www.flaticon.com/free-icons/work-in-progress" title="work in progress icons">Work in progress icons created by Freepik - Flaticon</a>'
+    },
+      {
+      title: "Firebase Icon", 
+      link: '<a href=" https://icons8.com/icons/set/firebase--white" title="firebase icon">Firebase icon created by Icons8</a>'
+    }, 
+      {
+      title: "Godot Icon", 
+      link: '<a href="https://godotengine.org/press/" title="Godot icon">Godot icon created by Godot Engine</a>'
+    },  
+      {
+      title: "D3 Icon", 
+      link: '<a href="https://icons8.com/icons/set/d3--white" title="d3 icon">D3.js icon created by Icons8</a>'
+    }, 
+     {
+      title: "Python Icon", 
+      link: '<a href="https://icons8.com/icons/set/python--white" title="python icon">Work in progress icons created by Icons8</a>'
+    }, 
+      {
+      title: "Express Icon", 
+      link: '<a href="https://icons8.com/icon/kg46nzoJrmTR/express-js" title="express icon">Express.js icon created by Icons8</a>'
+    }, 
   ];
+
+  // https://icons8.com/icons/set/firebase--white 
+  // https://godotengine.org/press/
+  // https://icons8.com/icons/set/d3--white
+  // https://icons8.com/icons/set/python--white
+//<a target="_blank" href="https://icons8.com/icon/kg46nzoJrmTR/express-js">Express Js</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>  
