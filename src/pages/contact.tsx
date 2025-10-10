@@ -12,7 +12,7 @@ export default function Contact() {
              <div className="contact-img">
                <Image
                  className="landing-img-mobile"
-                 src="/visuals/kw-pic.svg"
+                 src="/visuals/kw-img.jpg"
                  width={150}
                  height={150}
                  alt="profile"
@@ -21,14 +21,16 @@ export default function Contact() {
                 <h2>Let&apos;s Get in Touch</h2>
 
              <div className="contact-column">
-               <p className="subtitle">
-                 I&apos;m currently available for freelance work!
-               </p>
-               <p>
-                 Whether you need a website, an app, or just have questions about my
-                 work, feel free to reach out. I handle both design and development
-                 and would love to hear from you.
-               </p>
+               <p style={{  marginBottom: 0, marginTop: 12 }}>
+            I&apos;m a full-stack engineer, UX designer, and cybersecurity
+            graduate student, currently focused on part-time and freelance
+            opportunities, while remaining open to the right full-time role in tech.
+          </p>
+          <p style={{ fontSize: 13, marginBottom: 0, }}>
+            If you&apos;re looking for a website, an application, or simply have
+            questions about my work, feel free to reach out — I’d be happy to
+            connect and explore how we can collaborate!
+          </p>
                <div className="contact-row">
                  <div className="row">
                    <Image
@@ -37,7 +39,7 @@ export default function Contact() {
                      height={24}
                      alt={"linkedin"}
                    />
-                   <p style={{ marginLeft: 8, marginRight: 24 }}>LinkedIn</p>
+                   <p style={{ marginLeft: 8, marginRight: 24 }}>linkedin.com/in/kirsten-wigant</p>
                  </div>
                  <div className="row">
                    <Image
@@ -46,7 +48,8 @@ export default function Contact() {
                      height={24}
                      alt={"email"}
                    />
-                   <p style={{ marginLeft: 8 }}>kirsten.wigant@gmail.com</p>
+                   <p onClick={() => {navigator.clipboard.writeText('kirsten.wigant@gmail.com')}}
+ style={{ marginLeft: 8 }}>kirsten.wigant@gmail.com</p>
                  </div>
                </div>
              </div>

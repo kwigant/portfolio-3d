@@ -33,7 +33,7 @@ const SlideTitleCycler = ({ interval = 5000 }) => {
   }, [interval]);
 
   return (
-    <div style={{height: 100, }}>
+    <div style={{height: 80, }}>
       <AnimatePresence mode="wait">
         <motion.div
           key={titles[index]}

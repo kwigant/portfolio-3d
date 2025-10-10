@@ -1,7 +1,7 @@
 import { Center } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
 import { Suspense } from "react";
-import Model from "./Model";
+import FinalModel from "./FinalModel";
 import "../styles/globals.scss";
 import BackgroundAnimator from "./BackgroundAnimator";
 
@@ -41,7 +41,7 @@ export default function CanvasModel() {
       />
       <Suspense fallback={null}>
         <Center>
-          <Model/>
+          <FinalModel/>
         </Center>
       </Suspense>
     </Canvas>

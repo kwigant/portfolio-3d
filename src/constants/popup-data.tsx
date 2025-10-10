@@ -79,8 +79,8 @@ export const career = [
     {
       src: "/visuals/freelancing.svg",
       alt: "freelance",
-      title: "Freelance Web Developer",
-      description: "Kirsten Wigant Dev Studio",
+      title: "Freelance Web Designer & Developer",
+      description: "Kirsten Wigant Web Studio",
       date: "June 2025 - Present"
     },
      {

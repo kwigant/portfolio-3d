@@ -48,8 +48,8 @@ export default function DesktopPopups(props: DesktopPopups) {
         <Popup
           name={"Contact"}
           position={{
-            top: "63%",
-            left: "20%",
+            top: "55%",
+            left: "19%",
             width: "850px",
             height: "250px",
           }}
@@ -72,9 +72,9 @@ export default function DesktopPopups(props: DesktopPopups) {
         <Popup
           position={{
             top: "16%",
-            left: "34%",
-            width: "400px",
-            height: "520px",
+            left: "30%",
+            width: "520px",
+            height: "350px",
           }}
           name={"About"}
           onClose={() => props.closePopup()}

@@ -5,6 +5,7 @@ import AboutList from "@/components/AboutList";
 import Image from "next/image";
 import { abtData } from "@/constants/about-data";
 import MobileHeader from "@/components/mobile/MobileHeader";
+import Footer from "@/components/Footer";
 
 export default function About() {
   return (
@@ -39,6 +40,8 @@ export default function About() {
           
         ))}
       </div>
+           <div style={{marginTop: 48, width: '100%'}}><Footer margin={true}/></div> 
+      
     </div>
   );
 }

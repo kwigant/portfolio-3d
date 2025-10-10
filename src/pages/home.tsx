@@ -49,7 +49,7 @@ const Home: React.FC = () => {
           <MobileHome />
         )}
       </div>
-       {isDesktop && <Footer/>}
+       {isDesktop && <Footer margin={true}/>}
     </div>
   );
 };

@@ -4,30 +4,41 @@ import Link from "next/link";
 
 export default function PopupAbout() {
   return (
-    <div className='column' style={{alignItems:'center'}} >
-      <div className="landing-img-container">
-          <Image
-            className="landing-img-mobile"
-            src="/visuals/kw-pic.svg"
-            width={170}
-            height={170}
-            alt="profile"
-          />
-        </div>
-      <h2 style={{margin: 0}}>About Me</h2>
-       
+    <div className="column" style={{ alignItems: "center" }}>
+      <h2>About Me</h2>
+
+      <div className="row">
+                 <div className="landing-img-container">
+
+        <Image
+          className="landing-img-mobile"
+          src="/visuals/kw-img.jpg"
+          width={180}
+          height={180}
+          alt="profile"
+        />
+</div>
+        <div className="column" style={{ marginLeft: 24, maxWidth: 320 }}>
           <p>
-            In my free time I love to play music, get creative with different art mediums, and explore the outdoors! Though my favorite part of the day is returning to my cat Nessie.<br/><br/> My career journey has led me down various paths and I am excited to take on any new opportunity that comes my way! 
+            I&apos;m a full-stack engineer, UX designer, and cybersecurity
+            graduate student, currently focused on part-time and freelance
+            opportunities, while remaining open to the right full-time role in
+            tech.
           </p>
-         
-        <Link
-          style={{ textDecoration: "none" }}
-          href={"/about"}
-          className="secondary-btn"
-        >
-          See My Story
-        </Link>
-      
+        </div>
+      </div>
+      <p style={{fontSize: 15,}}>
+        In my free time I love to play music, get creative with different art
+        mediums, and explore the outdoors! Though my favorite part of the day is
+        returning to my cat Nessie.
+      </p>
+      <Link
+        style={{ textDecoration: "none" }}
+        href={"/about"}
+        className="secondary-btn"
+      >
+        See Full Story
+      </Link>
     </div>
   );
 }

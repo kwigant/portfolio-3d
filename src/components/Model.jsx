@@ -8,7 +8,6 @@ Command: npx gltfjsx@6.5.3 latest-portfolio.glb
 import React, { useRef, useState } from 'react'
 import { useGLTF, OrthographicCamera, PerspectiveCamera, Html } from '@react-three/drei'
 import { useFrame, useThree } from '@react-three/fiber'
-import { useRouter } from "next/navigation";
 
 export default function Model(props) {
   const { nodes, materials } = useGLTF('/latest-portfolio.glb')

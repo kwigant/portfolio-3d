@@ -48,12 +48,13 @@ export default function Popup({ name, position, onClose }: PopupProps) {
         if (position.height === "280px") return "popup-250-h"; // education
         if (position.height === "320px") return "popup-400-r"; // tech
         if (position.height === "480px") return "popup-400-r"; // projects
-        if (position.height === "520px") return "popup-250-h"; // about
         return "popup-400-l"; // career
       case "850px":
         return "popup-850"; // contact
       case "600px":
         return "popup-500"; // tech
+      case "520px":
+        return "popup-250-h" // about
     }
   };
 

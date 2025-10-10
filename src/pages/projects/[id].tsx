@@ -8,6 +8,7 @@ import Link from "next/link";
 import Image from "next/image";
 import ImageGallery from "@/components/ImageGallery";
 import MobileHeader from "@/components/mobile/MobileHeader";
+import Footer from "@/components/Footer";
 
 export default function Profile() {
   const router = useRouter();
@@ -117,6 +118,7 @@ export default function Profile() {
             <ImageGallery images={profile[0].projectDetails.images} startingIdx={profile[0].imgStartIdx}/>
           </main>
         </div>
+        <div style={{marginTop: 48}}><Footer margin={true}/></div>
       </div>
     );
   }

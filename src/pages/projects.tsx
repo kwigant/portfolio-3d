@@ -7,6 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import MobileHeader from "@/components/mobile/MobileHeader";
 import { project } from "@/constants/types";
+import Footer from "@/components/Footer";
 export default function Projects() {
   return (
     <div className="page-container">
@@ -47,6 +48,7 @@ export default function Projects() {
           ))}
         </div>
       ))}
+     <div style={{marginTop: 48, width: '100%'}}><Footer margin={true}/></div> 
     </div>
   );
 }
