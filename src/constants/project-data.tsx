@@ -17,7 +17,7 @@ export const allProjectData: projectData[] = [
         "Build a responsive website that clearly reflects my capabilities as both a developer and a designer, demonstrating both my technical proficiency and creative thinking.",
         "Design a clean, mobile-friendly interface that is easy to navigate and enjoyable to interact with, emphasizing usability and visual clarity.",
       ],
-      date: "June 2025",
+      date: "June 2025 - October 2025",
       role: "Lead Designer & Developer",
       techStack: [
         "React",
@@ -43,7 +43,7 @@ export const allProjectData: projectData[] = [
         },
         {
           title: "Bringing It All Together",
-          src: "/projects/portfolio/portfolio-final.png",
+          src: "/projects/portfolio/portfolio-final.svg",
           description:
             "After completing the 3D model, I revisited my original design and reimagined it to match this more immersive direction. While the underlying site is technically straightforward, the creative and iterative process behind it turned it into something I’m extremely proud to show you. It’s a reflection of both my development skills and design sensibilities, and I’m excited for you to explore and interact with it! For the best experience, view on desktop",
         },
@@ -161,7 +161,7 @@ export const allProjectData: projectData[] = [
         "Create a server that hosts the trained AI model and handles API request calls to the model",
         "Create a React Native app that allows users to take a picture of a tarot card and get a the name of the most likely tarot card from the model",
       ],
-      date: "February 2025 - Present",
+      date: "February 2025 - May 2025",
       role: "Lead Interaction Designer & Developer",
       techStack: [
         "Node.js + Express",

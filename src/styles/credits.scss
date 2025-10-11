@@ -1,0 +1,50 @@
+@use './globals.scss';
+
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display&display=swap');
+
+.credits {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+}
+h2 {
+  @extend h2;
+  
+  font-family: "Funnel Display", sans-serif;
+  margin: 0;
+}
+
+.credits-grid {
+  display: grid;
+  width: fit-content;
+  justify-content: center;
+  align-content: center;
+  margin-left: 64px;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 12px;
+  margin-bottom: 24px;
+  gap: 12;
+  p{
+    margin: 0
+  }
+}
+.credit {
+    height: "fit-content";
+     width: 400;
+  }
+
+@media (max-width: 500px) {
+ .credits-grid {
+    gap: 5;
+    margin: 0;
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .credit {
+    height: "fit-content";
+     width: 300;
+     text-wrap: wrap;
+  }
+}

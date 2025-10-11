@@ -1,3 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display&display=swap');
+h2 {
+  @extend h2;
+  
+  font-family: "Funnel Display", sans-serif;
+  margin: 0;
+}
 
 /** Tech Popup */
 .grid {

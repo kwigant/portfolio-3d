@@ -35,8 +35,8 @@ export default function Menu(props: MenuProps) {
         x
       </div>
       <Link href={"/about"} className="name-container">
-        <h2>Kirsten Wigant</h2>
-        <h4>Fullstack Engineer</h4>
+        <h2 style={{fontWeight: 'bold'}}>Kirsten Wigant</h2>
+        <h4 style={{fontSize: 18}}>Engineer, Designer, & Grad Student</h4>
       </Link>
 
       <div
@@ -57,7 +57,7 @@ export default function Menu(props: MenuProps) {
                 t.title
               )} hover-underline-animation left next-link`}
             >
-              {t.title}
+              <h3 style={{fontWeight: 'bold'}}>{t.title}</h3>
             </button>
           );
         })}

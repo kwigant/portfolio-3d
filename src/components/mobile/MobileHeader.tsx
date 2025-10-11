@@ -15,6 +15,7 @@ export default function MobileHeader() {
 
   return (
     <header
+    className="font-funnel"
       style={{
         justifyContent: "space-between",
         alignItems: "center",
@@ -29,8 +30,8 @@ export default function MobileHeader() {
         />
       </button>
       <div className="name-container">
-        <h2>Kirsten Wigant</h2>
-        <h4>Engineer, Designer, & Grad Student</h4>
+        <h2 style={{fontWeight: 'bold'}}>Kirsten Wigant</h2>
+        <h4 style={{fontSize: 18}}>Engineer, Designer, & Grad Student</h4>
       </div>
 
       <button onClick={() => setMenu(true)} className="next-link">

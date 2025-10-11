@@ -19,8 +19,8 @@ type PopupListProps = {
 export default function PopupList(props: PopupListProps) {
 
   return (
-    <div className="column">
-      <h2 >{props.title}</h2>
+    <div className="column font-funnel">
+      <h2 style={{fontWeight: 'bold'}}>{props.title}</h2>
       <ul>
         {props.list.map((l, i) => {
           return props.clickable && l.path ? (

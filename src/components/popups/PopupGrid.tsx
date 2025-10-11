@@ -12,8 +12,8 @@ type PopupGrid = {
 
 export default function PopupGrid(props: PopupGrid) {
   return (
-    <div className="column">
-      <h2>{props.title}</h2>
+    <div className="column font-funnel">
+      <h2 style={{fontWeight: 'bold'}}>{props.title}</h2>
       <div className="grid">
         {props.grid.map((t, i) => {
           return (

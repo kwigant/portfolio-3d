@@ -33,16 +33,18 @@ export default function Header(props: HeaderProps) {
 
   return (
     <header
+    className="font-funnel"
       style={{
         justifyContent: "center" ,
         alignItems: "center",
+        
       }}
     >
       {!props.back && (
         <>
           <h4
             onClick={() => setTabByURL("career")}
-            className={`${getTabStyle(
+            className={` ${getTabStyle(
               "career"
             )} hover-underline-animation left`}
           >
@@ -50,7 +52,7 @@ export default function Header(props: HeaderProps) {
           </h4>
           <h4
             onClick={() => setTabByURL("qualifications")}
-            className={`${getTabStyle(
+            className={` ${getTabStyle(
               "qualifications"
             )} hover-underline-animation left`}
           >
@@ -71,8 +73,8 @@ export default function Header(props: HeaderProps) {
       )}
 
       <Link href={"/about"} className="name-container">
-        <h2>Kirsten Wigant</h2>
-        <h4>Engineer, Designer & Grad Student</h4>
+        <h2 >Kirsten Wigant</h2>
+        <h4 >Engineer, Designer & Grad Student</h4>
       </Link>
 
       {props.home && (

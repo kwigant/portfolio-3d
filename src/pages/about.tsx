@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 
 export default function About() {
   return (
-    <div className="abt-page">
+    <div className="abt-page font-funnel">
       <div className={"desktop-view centered-column"}>
         <Header back={true} home={true} />
         <AboutList />

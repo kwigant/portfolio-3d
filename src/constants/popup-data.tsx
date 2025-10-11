@@ -52,7 +52,7 @@ export const projects = [
       title: "My Portfolio",
       description: "This responsive website created by me to show off my work",
       path: "/projects/portfolio",
-      date: "May 2025 - June 2025"
+      date: "June 2025 - October 2025"
     },
   
     {
@@ -61,7 +61,7 @@ export const projects = [
       title: "Tarot AI",
       description: "An app that uses AI to identify any tarot card",
       path: "/projects/tarot-ai",
-      date: "February 2025 - April 2025"
+      date: "February 2025 - May 2025"
     },
       {
       src: "/visuals/zen-tank.svg",
