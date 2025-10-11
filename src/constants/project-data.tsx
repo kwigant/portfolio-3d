@@ -318,7 +318,7 @@ export const allProjectData: projectData[] = [
         },
         {
           title: "From Prototype to Perspective",
-          src: "/projects/houseme/hm3.gif",
+          src: "/projects/houseme/housem-gif.gif",
           description:
             "Over 4+ years, we developed multiple functional prototypes—Android, React Native, and web—and secured $20k in investments. In hindsight, we could have been a lot more efficient. We started with an app idea but ended up with a website. Expertise was limited, and we had to become our own experts. Even though we didn’t end up launching, I’m still really proud of what we accomplished! It gave me the confidence to take on any project and a deeper understanding and respect of startup culture.",
         }

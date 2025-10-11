@@ -118,7 +118,7 @@ export default function Profile() {
             <ImageGallery images={profile[0].projectDetails.images} startingIdx={profile[0].imgStartIdx}/>
           </main>
         </div>
-        <div style={{marginTop: 48}}><Footer margin={true}/></div>
+        <div style={{marginTop: 48, marginRight: 48, marginLeft: 48}}><Footer margin={false}/></div>
       </div>
     );
   }

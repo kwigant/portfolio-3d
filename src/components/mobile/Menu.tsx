@@ -1,3 +1,5 @@
+'use client';
+
 import "@/styles/Header.scss";
 import "@/styles/globals.scss";
 import Image from "next/image";

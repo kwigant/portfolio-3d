@@ -30,7 +30,7 @@ export default function MobileHeader() {
       </button>
       <div className="name-container">
         <h2>Kirsten Wigant</h2>
-        <h4>Fullstack Engineer</h4>
+        <h4>Engineer, Designer, & Grad Student</h4>
       </div>
 
       <button onClick={() => setMenu(true)} className="next-link">

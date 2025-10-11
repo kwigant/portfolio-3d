@@ -36,6 +36,7 @@ const Home: React.FC = () => {
   if (!hasMounted) return null; // to do: loading component
 
   return (
+
     <div>
       {isDesktop && <Header back={false} />}
 

@@ -27,7 +27,7 @@ export default function Contact() {
             opportunities, while remaining open to the right full-time role in tech.
           </p>
           <p style={{ fontSize: 14, marginBottom: 0, }}>
-            If you&apos;re looking for a website, an application, or simply have
+            If you&apos;re in need of a website, an application, or simply have
             questions about my work, feel free to reach out — I’d be happy to
             connect and explore how we can collaborate!
           </p>

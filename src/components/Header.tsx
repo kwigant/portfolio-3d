@@ -1,3 +1,6 @@
+'use client';
+
+
 import "../styles/Header.scss";
 import "../styles/globals.scss";
 import Image from "next/image";
@@ -69,7 +72,7 @@ export default function Header(props: HeaderProps) {
 
       <Link href={"/about"} className="name-container">
         <h2>Kirsten Wigant</h2>
-        <h4>UX Engineer, Designer & Grad Student</h4>
+        <h4>Engineer, Designer & Grad Student</h4>
       </Link>
 
       {props.home && (
