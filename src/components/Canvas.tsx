@@ -12,7 +12,6 @@ export default function CanvasModel() {
       className="canvas"
       style={{height: "70vh", marginBottom: 0 }}
     >
-      <BackgroundAnimator />
       <hemisphereLight args={["#CB9FCD", "#3529A9", 4]} />
       <pointLight
         intensity={12}
@@ -34,6 +33,8 @@ export default function CanvasModel() {
         color={"yellow"}
         position={[6, 5, 0]}
       />
+      {/*night light*/}
+     <BackgroundAnimator />
       <directionalLight
         intensity={4}
         color={"#C097BD20"}

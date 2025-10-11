@@ -126,7 +126,7 @@ export default function FinalModel(props) {
           onMouseOver={() => setTabByURL('qualifications')}
           style={{
             background: '#b5e2d1ff',
-             color: '#292929ff',
+            color: '#292929ff',
             borderRadius: '50%',
             width: 40,
             height: 40,
