@@ -1,8 +1,10 @@
 @use './globals.scss';
+@import url("https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap");
 
 h2 {
   @extend h2;
-
+  
+  font-family: "Funnel Display", sans-serif;
   margin: 0;
 }
 

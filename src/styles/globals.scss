@@ -4,6 +4,15 @@ $body-color: #3c383b;
 $secondary-color: #898989;
 $primary-color-alpha: #f06a6a70;
 
+/* styles/globals.css */
+@font-face {
+  font-family: 'FunnelDisplay';
+  src: url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 .container {
   display: flex;
   margin: 48px 64px 24px 64px;
@@ -16,7 +25,7 @@ body {
   color: var(--foreground);
   height: 100%;
   background-color: white;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "FunnelDisplay", sans-serif;
 }
 
 footer {
@@ -78,7 +87,7 @@ footer {
 
 .font {
   color: $body-color;
-  font-family: "Funnel Display", sans-serif;
+  font-family: "Funnel Display", sans-serif !important;
 }
 
 h1 {
