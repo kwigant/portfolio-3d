@@ -39,15 +39,15 @@ export default function FinalModel(props) {
         <button
           onMouseOver={() => setTabByURL('projects')}
           style={{
-            background: '#b5e2d1ff',
-            color: '#292929ff',
+            background: '#90d8b2',
+            color: 'black',
             borderRadius: '50%',
-            width: 40,
-            height: 40,
+            width: 60,
+            height: 60,
             border: 'none',
             cursor: 'pointer',
             fontWeight: 'bold',
-            fontSize: 22,
+            fontSize: 28,
             zIndex: 0
           }}
         >
@@ -58,16 +58,16 @@ export default function FinalModel(props) {
         {<Html position={[-2.739, 9.6, 7.148]} zIndexRange={[1, 0]} center >
         <button
           onMouseOver={() => setTabByURL('contact')}
-          style={{
-            background: '#b5e2d1ff',
-            color: '#292929ff',
+           style={{
+            background: '#90d8b2',
+            color: 'black',
             borderRadius: '50%',
-            width: 40,
-            height: 40,
+            width: 60,
+            height: 60,
             border: 'none',
             cursor: 'pointer',
             fontWeight: 'bold',
-            fontSize: 22,
+            fontSize: 28,
             zIndex: 0
           }}
         >
@@ -83,16 +83,16 @@ export default function FinalModel(props) {
        {<Html position={[5.339, 8.8, 7.148]} zIndexRange={[1, 0]} center >
         <button
           onMouseOver={() => setTabByURL('about')}
-          style={{
-            background: '#b5e2d1ff',
-            color: '#292929ff',
+           style={{
+            background: '#90d8b2',
+            color: 'black',
             borderRadius: '50%',
-            width: 40,
-            height: 40,
+            width: 60,
+            height: 60,
             border: 'none',
             cursor: 'pointer',
             fontWeight: 'bold',
-            fontSize: 22,
+            fontSize: 28,
             zIndex: 0
           }}
         >
@@ -125,15 +125,15 @@ export default function FinalModel(props) {
         <button
           onMouseOver={() => setTabByURL('qualifications')}
           style={{
-            background: '#b5e2d1ff',
-            color: '#292929ff',
+            background: '#90d8b2',
+            color: 'black',
             borderRadius: '50%',
-            width: 40,
-            height: 40,
+            width: 60,
+            height: 60,
             border: 'none',
             cursor: 'pointer',
             fontWeight: 'bold',
-            fontSize: 22,
+            fontSize: 28,
             zIndex: 0
           }}
         >
@@ -167,16 +167,16 @@ export default function FinalModel(props) {
        {<Html position={[7.0, 4.1, 7.148]} zIndexRange={[1, 0]} center >
         <button
           onMouseOver={() => setTabByURL('career')}
-          style={{
-            background: '#b5e2d1ff',
-            color: '#292929ff',
+           style={{
+            background: '#90d8b2',
+            color: 'black',
             borderRadius: '50%',
-            width: 40,
-            height: 40,
+            width: 60,
+            height: 60,
             border: 'none',
             cursor: 'pointer',
             fontWeight: 'bold',
-            fontSize: 22,
+            fontSize: 28,
             zIndex: 0
           }}
         >
